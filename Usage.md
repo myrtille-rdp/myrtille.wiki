@@ -1,4 +1,4 @@
-Once Myrtille is installed on your server, you can use it at http://yourserver/myrtille. Set the rdp server address, user domain (if defined), name and password then click "Connect!" to log in. "Disconnect" to log out.
+Once Myrtille is installed on your server, you can use it at [http://yourserver/myrtille](http://yourserver/myrtille). Set the rdp server address, user domain (if defined), name and password then click "Connect!" to log in. "Disconnect" to log out.
 
 If you want connection information, you can enable stat (displayed on screen or browser console). If you want debug information, you can enable debug (logs are saved under the Myrtille "log" folder).
 
