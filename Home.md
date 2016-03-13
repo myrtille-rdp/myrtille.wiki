@@ -1,6 +1,6 @@
 Welcome to the myrtille wiki!
 
-[What is Myrtille?](https://github.com/cedrozor/myrtille/wiki/what-is-myrtille)  
+[What is Myrtille?](https://github.com/cedrozor/myrtille/wiki/What-is-Myrtille%3F)  
 [Introduction](https://github.com/cedrozor/myrtille/wiki/introduction)  
 [History](https://github.com/cedrozor/myrtille/wiki/history)  
 [Requirements](https://github.com/cedrozor/myrtille/wiki/requirements)  
