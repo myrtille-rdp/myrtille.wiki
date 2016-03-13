@@ -1,8 +1,8 @@
 ## Overview
-web browser <-> web gateway <-> wcf services <-> rdp client <-> rdp server
+> web browser <-> web gateway <-> wcf services <-> rdp client <-> rdp server
 
 ## Protocols
-web browser <-HTTP(S),XMLHTTP,WS(S)-> web gateway <-WCF-> wcf services <-SYSTEM-> rdp client <-RDP-> rdp server
+> web browser <-HTTP(S),XMLHTTP,WS(S)-> web gateway <-WCF-> wcf services <-SYSTEM-> rdp client <-RDP-> rdp server
 
 "SYSTEM" is simply starting FreeRDP as a local process, and capture the event of it being stopped.
 
@@ -12,7 +12,7 @@ It has 2 advantages: first, it's a bit faster than using TCP and, second, it gua
 
 After weighing pros and cons, I decided to kept it as is because it also has 2 additional benefits: setting up a named pipe in C++ is a bit simpler than a TCP socket (named pipes are handled as simple files) and having a single setup is easier for the end user.
 		
-web gateway <-_IPC_-> rdp client
+> web gateway <-IPC-> rdp client
 	
 However, I'm fully aware that it breaks the distributed architecture pattern. Thus, if you want, feel free to move the named pipes management up to the wcf services layer and proxy the data from/to the web gateway.
 
