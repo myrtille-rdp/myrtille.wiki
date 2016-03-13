@@ -3,7 +3,7 @@ First at all, ensure the Myrtille prerequisites are met (see "Prerequisites" sec
 - The installation fails
 	- Check the Windows events logs ("System", "Application", etc.).
 		
-- I can't access http://yourserver/myrtille
+- I can't access [http://yourserver/myrtille](http://yourserver/myrtille)
 	- Ensure IIS is started and "Myrtille.Web" application is running on the "MyrtilleAppPool" application pool.
 	- Ensure .NET 4.0 is installed and the "MyrtilleAppPool" is running on it.
 	- If using HTTPS, ensure a valid SSL certificate is installed on IIS and exported as .PFX into Myrtille "ssl" folder (see "Security" section).
