@@ -5,8 +5,8 @@ The Myrtille build have the two classic solution configurations: "Debug" and "Re
 
 ## Startup projects
 If you want to run Myrtille with Visual Studio, you should set startup projects on the solution in the following order (multiple startup projects):
-- Myrtille.Services (Start)
-- Myrtille.Web (Start)
+- **Myrtille.Services** (Start)
+- **Myrtille.Web** (Start)
 
 You can choose the browser you want to use by right-clicking an ASPX page into the "Myrtille.Web" project and click "Browse With...".
 
