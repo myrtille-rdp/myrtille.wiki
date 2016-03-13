@@ -1,8 +1,8 @@
 ## Overview
-**web browser <-> web gateway <-> wcf services <-> rdp client <-> rdp server**
+web browser <-> web gateway <-> wcf services <-> rdp client <-> rdp server
 
 ## Protocols
-**web browser <-HTTP(S),XMLHTTP,WS(S)-> web gateway <-WCF-> wcf services <-SYSTEM-> rdp client <-RDP-> rdp server**
+web browser <-HTTP(S),XMLHTTP,WS(S)-> web gateway <-WCF-> wcf services <-SYSTEM-> rdp client <-RDP-> rdp server
 
 "SYSTEM" is simply starting FreeRDP as a local process, and capture the event of it being stopped.
 
