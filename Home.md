@@ -1,4 +1,4 @@
-Welcome to the myrtille wiki!
+**Welcome to the myrtille wiki!**
 
 - [What is Myrtille?](https://github.com/cedrozor/myrtille/wiki/What-is-Myrtille%3F)  
 - [Introduction](https://github.com/cedrozor/myrtille/wiki/introduction)  
