@@ -3,7 +3,7 @@ If you want Visual Studio to load the Myrtille setup project, you have to instal
 
 The Myrtille build have the two classic solution configurations: "Debug" and "Release", on "Mixed Platforms" ("Win32" for C++ and "Any CPU" for C# projects).
 
-# Startup projects
+## Startup projects
 If you want to run Myrtille with Visual Studio, you should set startup projects on the solution in the following order (multiple startup projects):
 - Myrtille.Services (Start)
 - Myrtille.Web (Start)
