@@ -14,5 +14,5 @@ Welcome to the myrtille wiki!
 - [License](https://github.com/cedrozor/myrtille/wiki/license)  
 - [Author](https://github.com/cedrozor/myrtille/wiki/author)  
 - [Contributors](https://github.com/cedrozor/myrtille/wiki/contributors)  
-- [Troubleshoot - FAQ](https://github.com/cedrozor/myrtille/wiki/troubleshoot)  
+- [Troubleshoot (FAQ)](https://github.com/cedrozor/myrtille/wiki/troubleshoot-(FAQ))  
 - [Resources](https://github.com/cedrozor/myrtille/wiki/resources)  
