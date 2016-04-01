@@ -1,0 +1,3 @@
+- HTML4 and HTML5 support
+- File transfer
+- WebP compression
