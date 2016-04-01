@@ -3,6 +3,7 @@
 - [What is Myrtille?](https://github.com/cedrozor/myrtille/wiki/What-is-Myrtille%3F)  
 - [Introduction](https://github.com/cedrozor/myrtille/wiki/introduction)  
 - [History](https://github.com/cedrozor/myrtille/wiki/history)  
+- [Features](https://github.com/cedrozor/myrtille/wiki/features)  
 - [Requirements](https://github.com/cedrozor/myrtille/wiki/requirements)  
 - [Installation](https://github.com/cedrozor/myrtille/wiki/installation)  
 - [Usage](https://github.com/cedrozor/myrtille/wiki/usage)  
