@@ -1,12 +1,11 @@
-- Client: a HTML4 or HTML5 browser
-- Server: a RDP enabled computer, IIS 7.0+ and .NET 4.0+ (see related roles and features below)
+- HTTP(S) client: any HTML4 or HTML5 browser (starting from IE6!)
+- HTTP(S) to RDP gateway: IIS 7.0+ and .NET 4.0+ (see DOCUMENTATION.md for gateway prerequisites)
+- RDP server: any RDP enabled computer (preferably Windows Server but can also be Windows XP, 7, 8, 10. see DOCUMENTATION.md for configuration)
 
 ## Prerequisites
-Ensure the following Windows Server Roles and Features are installed on the machine on which you want to install Myrtille:
-- Remote Destop Services role (formerly Terminal Services). Myrtille only requires the Remote Desktop Session Host. You can either setup it manually (see notes and limitations below) or double click the Myrtille "RDPSetup.reg" file for automatic configuration (import registry keys).
-- Web Server role (IIS). Myrtille also requires .NET 4.0, which can be installed separately (using the Myrtille setup bootstrapper or a standalone installation package) or as a IIS feature.
-- Applications Server role. Myrtille requires the Windows Processes activation service support, through HTTP, TCP and named pipes.
-- Files Storage Service role. Should be installed automatically if the above roles are installed. Myrtille requires the files server feature in order to allow to upload/download file(s) to the connected users documents folders.
+- IIS 7.0+ (Web Server role on Windows Servers)
+- .NET 4.0+ (Web Server role > Applications Development > ASP.NET 4.5 on Windows Server 2012; can also be installed separately using a standalone .NET 4.x installer)
+- Microsoft Visual C++ 2015 redistributables. **CAUTION ** on Windows Server 2012, it requires the system to be fully updated (Windows updates) first; see notes and limitations
 
 ## File transfer
 Myrtille supports both local and network file storage. If you want your domain users to have access to their documents whatever the connected server, follow these steps:
@@ -17,6 +16,6 @@ Myrtille supports both local and network file storage. If you want your domain u
 - In the settings tab, ensure the user doesn't have exclusive rights to the documents folder (otherwise Myrtille won't be able to access it)
 
 ## Network
-Add the following rules to the machine firewall:
-- "Myrtille Websockets": allow both directions TCP port 8181
-- "Myrtille Websockets Secured": allow both directions TCP port 8431
+The installer adds the following rules to the machine firewall:
+- "Myrtille Websockets": allow both directions TCP port 8181 (default)
+- "Myrtille Websockets Secured": allow both directions TCP port 8431 (default)
