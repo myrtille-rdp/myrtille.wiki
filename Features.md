@@ -1,3 +1,4 @@
 - HTML4 and HTML5 support
+- HTTP(S) to RDP gateway
 - File transfer
 - WebP compression
