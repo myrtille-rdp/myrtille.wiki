@@ -1,4 +1,4 @@
-- HTML4 and HTML5 support
 - HTTP(S) to RDP gateway
-- File transfer
+- File transfer (local and roaming accounts)
+- Remote clipboard support
 - WebP compression
