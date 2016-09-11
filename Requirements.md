@@ -1,11 +1,12 @@
-- HTTP(S) client: any HTML4 or HTML5 browser (starting from IE6!)
-- HTTP(S) to RDP gateway: IIS 7.0+ and .NET 4.0+ (see DOCUMENTATION.md for gateway prerequisites)
-- RDP server: any RDP enabled computer (preferably Windows Server but can also be Windows XP, 7, 8, 10. see DOCUMENTATION.md for configuration)
+## Requirements
+- Browser: any HTML4 or HTML5 browser (starting from IE6!)
+- Gateway: IIS 7.0+, .NET 4.0+ and Microsoft Visual C++ 2015 redistributables (x86)
+- RDP server: any RDP enabled computer (preferably Windows Server but can also be Windows XP, 7, 8, 10)
 
 ## Prerequisites
 - IIS 7.0+ (Web Server role on Windows Servers)
 - .NET 4.0+ (Web Server role > Applications Development > ASP.NET 4.5 on Windows Server 2012; can also be installed separately using a standalone .NET 4.x installer)
-- Microsoft Visual C++ 2015 redistributables. **CAUTION ** on Windows Server 2012, it requires the system to be fully updated (Windows updates) first; see notes and limitations
+- Microsoft Visual C++ 2015 redistributables (x86). **CAUTION** on Windows Server 2012, it requires the system to be fully updated (Windows updates) first; see notes and limitations
 
 ## File transfer
 Myrtille supports both local and network file storage. If you want your domain users to have access to their documents whatever the connected server, follow these steps:
