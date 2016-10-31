@@ -1,4 +1,9 @@
 - HTTP(S) to RDP gateway
+- Start remote application from URL
 - File transfer (local and roaming accounts)
+- HTML4 and HTML5 support
 - Remote clipboard support
-- WebP compression
+- PNG, JPEG and WEBP compression
+- Realtime connection information
+- On-screen/console/logfile debug information
+- fully parameterizable
