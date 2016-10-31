@@ -1,8 +1,10 @@
-You need at least IIS 7.0+ before running the myrtille installer. It installs as a role on Windows Servers and as a feature on others Windows versions.
+You need at least IIS 7.0+ before installing myrtille (the HTTP(S) to RDP gateway). It installs as a role on Windows Servers and as a feature on others Windows versions.
+
+The .NET 4.0+ framework can be installed automatically by the myrtille installer (Setup.exe), enabled as a feature of IIS (Web Server role > Applications Development > ASP.NET 4.5 on Windows Server 2012) or installed standalone (https://www.microsoft.com/en-us/download/details.aspx?id=17718).
 
 All releases here: https://github.com/cedrozor/myrtille/releases
-- Setup.exe (preferred installation method): setup bootstrapper; automatically download and install .NET 4.0 and Microsoft Visual C++ 2015 redistributables (x86), if not already installed, then install the Myrtille MSI package
-- Myrtille.msi: Myrtille MSI package (x86)
+- Setup.exe (preferred installation method): setup bootstrapper
+- Myrtille.msi: MSI package (x86)
 
 ## Security
 The installer creates a self-signed certificate for myrtille (so you can use it at https://yourserver/myrtille), but you can set your own certificate (if you wish) as follow:
