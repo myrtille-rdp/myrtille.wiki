@@ -7,6 +7,7 @@
 - [Requirements](https://github.com/cedrozor/myrtille/wiki/requirements)  
 - [Installation](https://github.com/cedrozor/myrtille/wiki/installation)  
 - [Usage](https://github.com/cedrozor/myrtille/wiki/usage)  
+- [Start program from URL](https://github.com/cedrozor/myrtille/wiki/Start-program-from-URL)
 - [Notes and limitations](https://github.com/cedrozor/myrtille/wiki/notes-and-limitations)  
 - [Code organization](https://github.com/cedrozor/myrtille/wiki/code-organization)  
 - [Build](https://github.com/cedrozor/myrtille/wiki/build)  
