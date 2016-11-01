@@ -1,4 +1,4 @@
-First at all, ensure the Myrtille prerequisites are met (see "Prerequisites"). Note that IIS must be installed separately, before running the installer (see "Installation").
+First at all, ensure the Myrtille prerequisites are met (IIS 7.0+ and .NET 4.0+). Note that IIS must be installed separately, before running the installer (see "Installation").
 
 - The installation fails
 	- Prerequisites are not downloaded: the installer was run directly using the MSI file; this exclude the bootstrapper (Setup.exe), whose purpose is to check and download/install the prerequisites if necessary
