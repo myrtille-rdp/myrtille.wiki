@@ -2,6 +2,7 @@
 - Start remote application from URL
 - File transfer (local and roaming accounts)
 - HTML4 and HTML5 support
+- Responsive design
 - Remote clipboard support
 - PNG, JPEG and WEBP compression
 - Realtime connection information
