@@ -2,5 +2,5 @@
 - **Myrtille.Common**: C# code. Common helpers.
 - **Myrtille.Services**: C# code. WCF services, hosted by a Windows Service (or a console application in debug build). start/stop the rdp client and upload/download file(s) to/from the connected user documents folder.
 - **Myrtille.Services.Contracts**: C# code. WCF contracts (interfaces).
-- **Myrtille.Web**: C# code. Web application; link between the browser and the rdp client; maintain correlation between http and rdp sessions.
+- **Myrtille.Web**: C# code. IIS Web application; gateway between the browser and the rdp client; maintain correlation between http and rdp sessions.
 - **Myrtille.Setup**: MSI installer.
