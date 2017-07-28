@@ -1,6 +1,1 @@
-- Website:	http://cedrozor.github.io/myrtille
-- Sources:	https://github.com/cedrozor/myrtille
-- Tracker:	https://github.com/cedrozor/myrtille/issues
-- Wiki:		https://github.com/cedrozor/myrtille/wiki
-- Support:	https://groups.google.com/forum/#!forum/myrtille_rdp
-- Demo:		https://www.youtube.com/watch?v=l4CL8h0KfQ8
+Myrtille does support multiple users sessions/tabs. There is no limitation about the maximal number of concurrent users beside what the rdp server(s) can handle (number of CALs, CPU, RAM?). Regarding the gateway, a simple dual core CPU with 4GB RAM can handle up to 50 simultaneous sessions (about 50MB RAM by rdp client process). Each session uses about 20KB/sec bandwidth with the browser.
