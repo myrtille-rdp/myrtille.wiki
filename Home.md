@@ -5,6 +5,7 @@
 - [History](https://github.com/cedrozor/myrtille/wiki/history)  
 - [Features](https://github.com/cedrozor/myrtille/wiki/features)  
 - [Requirements](https://github.com/cedrozor/myrtille/wiki/requirements)  
+- [Resources](https://github.com/cedrozor/myrtille/wiki/resources)  
 - [Installation](https://github.com/cedrozor/myrtille/wiki/installation)  
 - [Usage](https://github.com/cedrozor/myrtille/wiki/usage)  
 - [Start program from URL](https://github.com/cedrozor/myrtille/wiki/Start-program-from-URL)
@@ -17,4 +18,4 @@
 - [Author](https://github.com/cedrozor/myrtille/wiki/author)  
 - [Contributors](https://github.com/cedrozor/myrtille/wiki/contributors)  
 - [Troubleshoot (FAQ)](https://github.com/cedrozor/myrtille/wiki/troubleshoot-(FAQ))  
-- [Resources](https://github.com/cedrozor/myrtille/wiki/resources)  
+- [Links](https://github.com/cedrozor/myrtille/wiki/links)  
