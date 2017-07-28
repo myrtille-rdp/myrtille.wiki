@@ -1,6 +1,6 @@
 ## Requirements
 - Browser: any HTML4 or HTML5 browser (starting from IE6!). No extension or administrative rights required.
-- Gateway (myrtille): IIS 7.0+ and .NET 4.0+
+- Gateway (myrtille): IIS 7 or greater (preferably IIS 8+ with websocket protocol enabled) and .NET 4.5+
 - RDP server: any RDP enabled computer (preferably Windows Server but can also be Windows XP, 7, 8, 10)
 
 ## File transfer
@@ -10,8 +10,3 @@ Myrtille supports both local and network file storage. If you want your domain u
 - Create a Group Policy (GPO), or edit the default one, on your domain server with a folder redirection rule (for the "Documents" folder, see https://mizitechinfo.wordpress.com/2014/11/18/simple-step-configure-folder-redirection-in-window-server-2012-r2/)
 - In the target tab, select basic configuration to redirect everyone's folder to the same location, with create a folder for each user under the root path (the network share)
 - In the settings tab, ensure the user doesn't have exclusive rights to the documents folder (otherwise Myrtille won't be able to access it)
-
-## Network
-The installer adds the following rules to the machine firewall:
-- "Myrtille Websockets": allow both directions TCP port 8181 (default)
-- "Myrtille Websockets Secured": allow both directions TCP port 8431 (default)
