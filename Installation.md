@@ -8,8 +8,8 @@ The installer does install myrtille under the IIS default website and creates a 
 
 All releases here: https://github.com/cedrozor/myrtille/releases
 
-Setup.exe (preferred installation method): setup bootstrapper
-Myrtille.msi: MSI package (x86)
+- Setup.exe (preferred installation method): setup bootstrapper
+- Myrtille.msi: MSI package (x86)
 
 ## Security
 The installer creates a self-signed certificate for myrtille (so you can use it at https://myserver/myrtille), but you can set your own certificate (if you wish).
