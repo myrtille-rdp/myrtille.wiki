@@ -8,7 +8,7 @@
 - [Resources](https://github.com/cedrozor/myrtille/wiki/resources)  
 - [Installation](https://github.com/cedrozor/myrtille/wiki/installation)  
 - [Usage](https://github.com/cedrozor/myrtille/wiki/usage)  
-- [Start program from URL](https://github.com/cedrozor/myrtille/wiki/Start-program-from-URL)
+- [Auto-connect / Start program from URL](https://github.com/cedrozor/myrtille/wiki/Auto-connect-&-Start-remote-application-from-URL)
 - [Notes and limitations](https://github.com/cedrozor/myrtille/wiki/notes-and-limitations)  
 - [Code organization](https://github.com/cedrozor/myrtille/wiki/code-organization)  
 - [Build](https://github.com/cedrozor/myrtille/wiki/build)  
