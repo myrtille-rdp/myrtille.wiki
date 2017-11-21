@@ -2,7 +2,7 @@ Myrtille provides a simple and fast access to remote desktops and applications t
 
 Technically, Myrtille is an HTTP(S) to RDP gateway.
 
-It works by forwarding the user inputs (keyboard, mouse, touchscreen) from a web browser to an HTTP(S) gateway, then up to an RDP client which maintain a session with an RDP server.
+It works by forwarding the user inputs (keyboard, mouse, touchscreen) from a web browser to an HTTP(S) gateway, then up to an RDP client which maintains a session with an RDP server.
 
 The display resulting, or not, of such actions is streamed back to the browser, from the rdp client and through the gateway.
 
