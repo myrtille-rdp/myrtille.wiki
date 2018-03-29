@@ -1,3 +1,0 @@
-- Catalin Trifanescu (AppliKr developer: application server. Steemind cofounder)
-- Fabien Janvier (AppliKr developer: website css, clipping algorithm, websocket server)
-- UltraSam (AppliKr developer: rdp client, http gateway)
